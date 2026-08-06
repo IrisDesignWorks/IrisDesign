@@ -54,6 +54,10 @@ html {
 
 body {
     font-stretch: normal;
+    line-break: strict;
+    overflow-wrap: break-word;
+    word-break: normal;
+    text-wrap: pretty;
     min-width: 320px;
     overflow-x: hidden;
     color: var(--ink);
@@ -251,6 +255,22 @@ button {
    Typography and common elements
 ============================================================ */
 
+@supports (word-break: auto-phrase) {
+    body {
+        word-break: auto-phrase;
+    }
+}
+
+h1,
+h2,
+h3,
+.hero-ja,
+.page-ja,
+.lead,
+.cta-message {
+    text-wrap: balance;
+}
+
 .eyebrow {
     color: var(--gray);
     font: 400 12px var(--font-en);
@@ -334,13 +354,14 @@ button {
 }
 
 .concept-title {
-    max-width: 9em;
+    max-width: none;
     margin-top: 26px;
     color: #4d4d52;
     font-size: clamp(28px, 3.3vw, 44px);
     font-weight: 200;
     line-height: 1.5;
     letter-spacing: 0.035em;
+    white-space: nowrap;
 }
 
 .split p + p {
@@ -463,6 +484,26 @@ button {
     );
 }
 
+.pastel-mint-blue {
+    background: linear-gradient(
+        135deg,
+        rgba(176, 232, 210, 0.48) 0%,
+        rgba(170, 225, 222, 0.44) 46%,
+        rgba(173, 211, 242, 0.40) 76%,
+        rgba(255, 255, 255, 0.94) 100%
+    );
+}
+
+.pastel-mint-magenta {
+    background: linear-gradient(
+        135deg,
+        rgba(200, 239, 189, 0.48) 0%,
+        rgba(207, 235, 190, 0.44) 48%,
+        rgba(246, 191, 220, 0.22) 78%,
+        rgba(255, 255, 255, 0.94) 100%
+    );
+}
+
 .pastel-pink {
     background: linear-gradient(
         135deg,
@@ -495,7 +536,7 @@ button {
     max-width: 30em;
     margin: 30px auto 40px;
     color: #4d4d52;
-    font-size: clamp(19px, 2vw, 27px);
+    font-size: clamp(14px, 1.3vw, 17px);
     font-weight: 300;
     line-height: 1.65;
     letter-spacing: 0.025em;
@@ -892,7 +933,7 @@ dd {
     .cta .cta-message {
         max-width: 100%;
         margin: 24px auto 34px;
-        font-size: 19px;
+        font-size: 14px;
         line-height: 1.75;
         text-align: center;
     }
@@ -1082,21 +1123,14 @@ dd {
 .project-featured-media figcaption,
 .portfolio-item figcaption {
     display: flex;
-    justify-content: space-between;
-    gap: 20px;
+    justify-content: flex-start;
+    gap: 0;
     padding: 15px 4px 0;
     color: var(--gray);
     font: 400 10px var(--font-en);
     letter-spacing: 0.12em;
 }
 
-.project-featured-media figcaption span:last-child,
-.portfolio-item figcaption span:last-child {
-    overflow: hidden;
-    text-align: right;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-}
 
 .portfolio-gallery-top {
     display: grid;

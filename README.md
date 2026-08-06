@@ -58,3 +58,100 @@ Worksページでは、各カテゴリの全画像をファイル名順で横ス
 - Noto Sans JP設定
 
 GitHubへ更新する場合は、ZIPを展開し、このフォルダ内のファイルと `images` フォルダをすべてリポジトリ直下へ上書きしてください。
+
+## v51 変更内容
+
+HOMEとWorksの下部にある
+「業務内容や納期が未確定の段階でも、お気軽にご相談ください。」
+の文字サイズを、Worksページ冒頭の説明文と同じサイズに統一しました。
+
+## v52 変更内容
+
+Worksページの全42画像について、画像下に表示されていた元ファイル名を削除しました。
+画像番号（01、02、03…）のみ表示します。
+
+## v53 変更内容
+
+HOMEのSelected Works内の見出しを変更しました。
+
+- 公共施設 実施設計サポート → 実施設計サポート
+- その他図面制作 → 図面制作
+
+## v54 変更内容
+
+- AboutのConcept「アイデアを現実へ。」を常に1行で表示
+- 全ページに日本語の禁則処理と読みやすい自動改行を適用
+- 見出しは行の長さが偏りにくいバランス改行を適用
+- 対応ブラウザでは日本語の文節を考慮した改行を使用
+
+## v55 変更内容
+
+HOMEのカテゴリカラーと統一しました。
+
+- Services「CG Visualization」：パープル系
+- Services「3D Modeling」：ブルー系
+- About「Visualization」：パープル系
+- About「Reliability」：ブルー系（維持）
+
+## v56 変更内容
+
+HOMEの柔らかな配色と調和するよう、以下のカードを
+薄いグリーンから淡いマゼンタを経て白へ抜けるグラデーションに変更しました。
+
+- Services：CAD Documentation
+- About：Precision
+
+## v57 変更内容
+
+Servicesの「CAD Documentation」とAboutの「Precision」の背景を、
+白を使わず、薄いグリーンから淡いマゼンタへつながる2色グラデーションに変更しました。
+
+## v58 変更内容
+
+Servicesの「CAD Documentation」とAboutの「Precision」の背景を、
+グリーンをやや多めにし、淡いマゼンタを経て最後に白へ自然に抜ける
+3色グラデーションへ変更しました。
+
+## v59 変更内容
+
+カテゴリカラーを次のルールに統一しました。
+
+HOME
+- 01 実施設計サポート：グリーン
+- 02 図面制作：ブルー
+- 03 CGパース制作：パープル
+- 04 3Dモデル制作：淡いマゼンタ
+
+Services
+- CAD Documentation：グリーン
+- CG Visualization：パープル
+- 3D Modeling：淡いマゼンタ
+
+About
+- Precision：グリーン
+- Visualization：パープル
+- Reliability：ブルー
+
+## v60 変更内容
+
+Services
+- CAD Documentation：グリーンとブルーのグラデーション
+- CG Visualization：パープル（変更なし）
+- 3D Modeling：マゼンタ（変更なし）
+
+About
+- Precision：グリーンとブルーのグラデーション
+- Visualization：パープル（変更なし）
+- Reliability：マゼンタ
+
+## v61 変更内容
+
+Servicesの「CAD Documentation」とAboutの「Precision」の背景を、
+グリーンからブルーへつなぎ、最後に白へ自然に抜けるグラデーションへ変更しました。
+
+## v62 変更内容
+
+Servicesの「CAD Documentation」とAboutの「Precision」の背景について、
+黄みを感じるグリーンを青みのあるグリーンへ変更しました。
+
+グリーンからブルーへつながり、最後に白へ抜ける寒色系グラデーションです。
